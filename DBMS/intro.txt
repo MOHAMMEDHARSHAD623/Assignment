@@ -1,0 +1,278 @@
+data?
+raw facts, measurement or sympols. On its own , it may mean very little.Its was
+unprocessed and not meaningfull.
+
+information?
+the  processed and meaningfull data  is know  as  information. it was used to 
+take decisions.
+
+database?
+an ornganized collection of  related data, stored so  it can be accessed , 
+updated and retrieved efficiently. 
+
+DMBS?
+DBMS - data base  management system. its is used to define , store, retrive ,
+update and adminster data. actually DBMS is a software.
+user software -> DBMS software -> Database 
+
+RDBMS?
+Relation Database  management system.A DBMS build on the Relational approach:
+data lives in tables made of rows and columns.
+eg: an institute keeps learners in a students table and course ina course table.
+Every RDBMS is a DBMS , but not Every DBMS is an RDBMS.
+
+where does SQL fit?
+Database - ornganized collection of data -> A college's student data.
+DBMS - software that manages a database -> postgreSQL server software.
+RDBMS - DBMS using the Relational approach -> MySQL
+SQL - Language used to talk to Relational database -> a request send by Django app.
+
+cardinality?
+cardinality tells us how many instance of one entity connect to instance of another
+
+SQL is a Language. MySQL is a product that supports it.
+
+authentication - who  are you?
+authorization - what may you do?
+
+table name - entity = real world instance - students
+column - attribute = properties - ID,CLASS,AGE
+row/record - tuple
+
+redundancy - Data redundancy is the duplication of the same data across
+multiple places in a database
+
+inconsistency - data inconsistency occurs when those duplicate copies 
+contain conflicting or mismatched values.
+====================================================================================
+assign: popular Database system.
+MySQL -
+features:
+• Multiple storage engines (InnoDB)
+• Replication & partitioning
+• JSON storage
+• ACID compliant
+
+Advantages	
+• Fast read speeds
+• Easy setup & administration
+• Huge community & cloud support
+• Free open-source core
+
+
+Disadvantages	
+• Not 100% SQL standard compliant
+• Slower on heavy concurrent writes
+• Corporate ownership concerns (Oracle)
+
+
+Where It Is Used	
+• Web applications
+• Content Management Systems (WordPress)
+• E-commerce platforms
+(e.g., YouTube, Uber)
+
+
+When to Use It	
+Choose when you need quick deployment, low cost, and high read performance 
+for standard web apps.
+
+=======================================================================================
+PostgreSQL -
+features:
+• Strict ACID & MVCC
+• Custom data types & extensions (PostGIS)
+• Advanced JSONB support
+• Complex indexing
+
+
+Advantages
+• Completely free (no vendor lock-in)
+• Handles complex queries effortlessly
+• Strict data integrity
+• Highly extensible
+
+
+Disadvantages
+• Higher memory usage per connection
+• Slower on simple read-only tasks
+• Steeper tuning curve
+
+
+Where It Is Used
+• Data warehousing
+• Geospatial & mapping apps
+• Financial systems & complex APIs
+(e.g., Instagram, Reddit)
+
+
+When to Use It
+Choose when data integrity, complex analytical queries, and open-source 
+freedom are top priorities.
+
+=====================================================================================
+Oracle Database -
+features:
+• Real Application Clusters (RAC)
+• In-memory processing
+• Automated ML tuning
+• Multi-model architecture
+
+
+Advantages
+• Unmatched scale & performance
+• Top-tier enterprise security
+• 24/7 dedicated vendor support
+• High fault tolerance
+
+
+Disadvantages
+• Very expensive licensing
+• Heavy hardware requirements
+• Complex administration
+
+
+Where It Is Used
+• Global banking & finance
+• Telecom networks
+• Healthcare & government
+(e.g., Bank of America, AT&T)
+
+
+When to Use It
+Choose for massive, mission-critical enterprise workloads where budget
+is secondary to uptime.
+
+====================================================================================
+Microsoft SQL Server -
+features:
+• Built-in BI tools (SSRS, SSIS, SSAS)
+• Always On availability
+• T-SQL extensions
+• Deep Azure integration
+
+
+Advantages
+• Intuitive GUI tools (SSMS)
+• Seamless Windows/.NET compatibility
+• Strong official documentation
+• Rich analytics suite
+
+
+Disadvantages
+• High enterprise licensing costs
+• Complex pricing tiers
+• Best suited mainly for Microsoft stacks
+
+
+Where It Is Used
+• Corporate IT systems
+• Enterprise Resource Planning (ERP)
+• Business Intelligence
+(e.g., Stack Overflow, Dell)
+
+
+When to Use It
+Choose when your organization already operates heavily on Windows servers,
+C#, or Microsoft Azure.
+
+======================================================================================
+SQLite -
+features:
+• Serverless engine
+• Single-file storage
+• Zero configuration
+• Tiny footprint (< 1 MB)
+
+
+Advantages
+• Zero setup or maintenance
+• Fast local disk read/write
+• Cross-platform portability
+• Public domain (completely free)
+
+
+Disadvantages
+• Poor write concurrency (one write at a time)
+• No built-in user security
+• Not built for massive datasets or networks
+
+
+Where It Is Used
+• Mobile apps (iOS/Android)
+• Web browsers & desktop apps
+• IoT & embedded devices
+(e.g., Firefox, WhatsApp)
+
+
+When to Use It
+Choose when an app needs local, self-contained storage on a 
+single device without a network server.
+
+=======================================================================================
+DATA MODEL?
+A data model is a plan that describe what data we  stored , how it is  organized, and
+how  the piece connection
+
+DATA MODELING?
+there are 3 lvls:
+1.Conceptual - what date is stored?
+2.logical - how organized data stored ?
+3.physical - how stored the data?  -- code
+
+
+XML - extensible markable language 
+
+types of data modeling:
+1.hierarchical model - each child as only one parent
+2.network model - A child can have many  parents
+3.entity relationship (ER) model -
+4.object oreinted model - data and behaviour live together. - object (instance) 
+created from the class.
+5. Relational model - tables linked by shared values.
+
+=====================================================================================
+IMPOSITION - - - - - - - - -  - -  - - - - -  - - - - - 
+types of attribute:
+1. simple
+2. composite
+3.single valued
+4. multi-valued
+5.derived 
+6.optional
+
+========================================================================================
+why do we need keys?
+A key is one or more columns used to identify rows or connect tables.
+
+there are 7 keys:
+definition:
+purpose:
+
+1.Super key : parent category(logical)
+    Any  column or group of  columns that can uniquely indentify a row. 
+Finds exactly one  row.Starting point for choosing a key.
+
+2.Candidate key:(logical and applications)
+    A super key  with no  extra columns.the smallest set that still identifies a row.
+Give us the best  options for the primary key.
+
+3.Primary key:(applications)
+    The one Candidate key chosen as the main identifier of a table.
+The official ID of every row, and the target other tables point to.
+
+4.Alternate key:(logical and applications)
+    A Candidate key that was NOT chosen as the  primary key.
+keeps other valid identifiers available  for lookup.
+
+5.Foreign key:(applications)
+    A column in one table that holds the  primary key value  of another table.
+Connect tables and shows relationship.
+
+6.Composite key:(logical) "alone repeats but  pair doesn't repeat"
+    A key made of two or more columns used together.
+identifies a row when no single  column can.
+
+7.Unique key:(applications)
+    A column (or group) whose values must never repeat in the table.
+prevents duplicate such as the same email used twice.

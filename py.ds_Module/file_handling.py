@@ -151,7 +151,6 @@ write lines"""
 # import shutil
 # shutil.rmtree('arshhh')
 
-
 """ os.path.exist - used for checking the file is exist or not.if yes,it will return  true using os.path.exist()
 os.rename - used for rename the file name using os.rename()
 os.remove - used for remove or delete  the file using os.remove()
